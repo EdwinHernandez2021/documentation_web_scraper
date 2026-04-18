@@ -1,0 +1,33 @@
+# Cryptographic Services[Â¶](#cryptographic-services "Link to this heading")
+
+The modules described in this chapter implement various algorithms of a
+cryptographic nature. They are available at the discretion of the installation.
+Hereâs an overview:
+
+* [`hashlib` â Secure hashes and message digests](hashlib.html)
+  + [Hash algorithms](hashlib.html#hash-algorithms)
+  + [Usage](hashlib.html#usage)
+  + [Constructors](hashlib.html#constructors)
+  + [Attributes](hashlib.html#attributes)
+  + [Hash Objects](hashlib.html#hash-objects)
+  + [SHAKE variable length digests](hashlib.html#shake-variable-length-digests)
+  + [File hashing](hashlib.html#file-hashing)
+  + [Key derivation](hashlib.html#key-derivation)
+  + [BLAKE2](hashlib.html#blake2)
+    - [Creating hash objects](hashlib.html#creating-hash-objects)
+    - [Constants](hashlib.html#constants)
+    - [Examples](hashlib.html#examples)
+      * [Simple hashing](hashlib.html#simple-hashing)
+      * [Using different digest sizes](hashlib.html#using-different-digest-sizes)
+      * [Keyed hashing](hashlib.html#keyed-hashing)
+      * [Randomized hashing](hashlib.html#randomized-hashing)
+      * [Personalization](hashlib.html#personalization)
+      * [Tree mode](hashlib.html#tree-mode)
+    - [Credits](hashlib.html#credits)
+* [`hmac` â Keyed-Hashing for Message Authentication](hmac.html)
+* [`secrets` â Generate secure random numbers for managing secrets](secrets.html)
+  + [Random numbers](secrets.html#random-numbers)
+  + [Generating tokens](secrets.html#generating-tokens)
+    - [How many bytes should tokens use?](secrets.html#how-many-bytes-should-tokens-use)
+  + [Other functions](secrets.html#other-functions)
+  + [Recipes and best practices](secrets.html#recipes-and-best-practices)

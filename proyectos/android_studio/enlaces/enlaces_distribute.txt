@@ -1,0 +1,6 @@
+https://developer.android.com/distribute
+https://developer.android.com/distribute/marketing-tools
+https://developer.android.com/distribute/marketing-tools/brand-guidelines
+https://developer.android.com/distribute/play-billing
+https://developer.android.com/distribute/play-policies
+https://developer.android.com/distribute/play-services

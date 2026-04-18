@@ -1,0 +1,14 @@
+https://developer.android.com/design
+https://developer.android.com/design-for-safety/privacy-sandbox
+https://developer.android.com/design/ui
+https://developer.android.com/design/ui/cars
+https://developer.android.com/design/ui/large-screens
+https://developer.android.com/design/ui/mobile
+https://developer.android.com/design/ui/mobile/guides/foundations/accessibility
+https://developer.android.com/design/ui/tv
+https://developer.android.com/design/ui/tv/guides/foundations/design-for-tv
+https://developer.android.com/design/ui/wear
+https://developer.android.com/design/ui/wear/guides/get-started
+https://developer.android.com/design/ui/widget
+https://developer.android.com/design/ui/xr
+https://developer.android.com/design/ui/xr/guides/get-started

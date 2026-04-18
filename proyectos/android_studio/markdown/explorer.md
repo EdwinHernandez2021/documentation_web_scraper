@@ -1,0 +1,174 @@
+* [Android Developers](https://developer.android.com/)
+* [Get started](https://developer.android.com/get-started/overview)
+* [Jetpack](https://developer.android.com/jetpack)
+* [Libraries](https://developer.android.com/jetpack/androidx/explorer)
+
+# Explore the Jetpack libraries by type Stay organized with collections Save and categorize content based on your preferences.
+
+
+
+
+
+Select a category:
+
+All
+Popular
+Beyond phones
+Data
+Graphics
+  
+  
+Lifecycle
+Media
+Navigation
+Security
+Performance/Test
+  
+  
+ UI
+
+\* Popular and often-used library
+
+| Library | Description |
+| --- | --- |
+| [activity \*](/jetpack/androidx/releases/activity) | Access composable APIs built on top of Activity. |
+| [ads](/jetpack/androidx/releases/ads) | Get an advertising ID with or without Play Services. |
+| [annotation](/jetpack/androidx/releases/annotation) | Expose metadata that helps tools and other developers understand your app's code. |
+| [appcompat \*](/jetpack/androidx/releases/appcompat) | Allows access to new APIs on older API versions of the platform (many using Material Design). |
+| [appfunctions](/jetpack/androidx/releases/appfunctions) | Allows apps to share functionality and data with AI assistants, enabling them to discover and execute tasks directly on the device to fulfill user requests. |
+| [appsearch \*](/jetpack/androidx/releases/appsearch) | Build custom in-app search capabilities for your users. |
+| [arch.core](/jetpack/androidx/releases/arch-core) | Helper for other arch dependencies, including JUnit test rules that can be used with LiveData. |
+| [asynclayoutinflater](/jetpack/androidx/releases/asynclayoutinflater) | Inflate layouts asynchronously to avoid jank in the UI. |
+| [autofill](/jetpack/androidx/releases/autofill) | Improve autofill accuracy via extending hints. |
+| [benchmark](/jetpack/androidx/releases/benchmark) | Accurately measure your code's performance within Android Studio. |
+| [biometric](/jetpack/androidx/releases/biometric) | Authenticate with biometrics or device credentials, and perform cryptographic operations. |
+| [bluetooth](/jetpack/androidx/releases/bluetooth) | Use the Android platform's Bluetooth features with backward-compatible APIs. |
+| [browser](/jetpack/androidx/releases/browser) | Display webpages in the user's default browser. |
+| [car-app](/jetpack/androidx/releases/car-app) | Build templated apps for Android Auto and Android Automotive OS. |
+| [camera \*](/jetpack/androidx/releases/camera) | Build mobile camera apps. |
+| [camera.media3](/jetpack/androidx/releases/camera-media3) | TODO |
+| [camera.featurecombinationquery](/jetpack/androidx/releases/camera-featurecombinationquery) | Query camera capabilities. |
+| [camera.viewfinder](/jetpack/androidx/releases/camera-viewfinder) | Standalone Composable and View based Viewfinder for Camera" |
+| [cardview](/jetpack/androidx/releases/cardview) | Implement the Material Design card pattern with round corners and drop shadows. |
+| [collection](/jetpack/androidx/releases/collection) | Reduce the memory impact of existing and new collections that are small. |
+| [compose \*](/jetpack/androidx/releases/compose) | Define your UI programmatically with composable functions that describe its shape and data dependencies. |
+| [compose.animation](/jetpack/androidx/releases/compose-animation) | Build animations in their Jetpack Compose applications to enrich the user experience. |
+| [compose.compiler](/jetpack/androidx/releases/compose-compiler) | Transform @Composable functions and enable optimizations with a Kotlin compiler plugin. |
+| [compose.foundation](/jetpack/androidx/releases/compose-foundation) | Write Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. |
+| [compose.material](/jetpack/androidx/releases/compose-material) | Build Jetpack Compose UIs with ready to use Material Design Components. This is the higher level entry point of Compose, designed to provide components that match those described at www.material.io. |
+| [compose.material3](/jetpack/androidx/releases/compose-material3) | Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. |
+| [compose.material3.adaptive](/jetpack/androidx/releases/compose-material3-adaptive) | Use the Material 3 adaptive library to create adaptive UIs that will adapt themselves automatically according to the current window configurations like window size classes or device postures. The library provides both default scaffold implementations and necessary building block composables to create your own custom experiences. |
+| [compose.remote](/jetpack/androidx/releases/compose-remote) | Remote Compose is a framework to create UI for remote surfaces |
+| [compose.runtime](/jetpack/androidx/releases/compose-runtime) | Fundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. |
+| [compose.ui](/jetpack/androidx/releases/compose-ui) | Fundamental components of compose UI needed to interact with the device, including layout, drawing, and input. |
+| [concurrent](/jetpack/androidx/releases/concurrent) | Move tasks off the main thread with coroutines and take advantage of ListenableFuture. |
+| [constraintlayout](/jetpack/androidx/releases/constraintlayout) | Position and size widgets in a flexible way with relative positioning. |
+| [contentpager](/jetpack/androidx/releases/contentpager) | Load and page across ContentProvider data in a background thread. |
+| [coordinatorlayout](/jetpack/androidx/releases/coordinatorlayout) | Position top-level application widgets, such as AppBarLayout and FloatingActionButton. |
+| [core](/jetpack/androidx/releases/core) | Target the latest platform features and APIs while also supporting older devices. |
+| [core.uwb](/jetpack/androidx/releases/core-uwb) | Implement UWB (ultra-wideband) on supported devices. |
+| [credentials](/jetpack/androidx/releases/credentials) | This library provides unified access to a user's credentials. This can include passwords, passkeys and federated credentials. This library should be used to provide seamless and secure sign-in experiences. |
+| [credentials.providerevents](/jetpack/androidx/releases/credentials-providerevents) | This library provides a set of APIs for credential providers to participate in provider events, such as credential transfer and signal credential changes. |
+| [credentials.registry](/jetpack/androidx/releases/credentials-registry) | To solve for these, we are adding a new registry mechanism that allows an app to provide digital credentials in a privacy-preserving way. At a high level, the provider app will be pre-registering all their candidate digital credentials with the Credential Manager; When Credential Manager receives an app request for a specific digital credential, it will run the credential matching and user selector UI in a sandbox. |
+| [cursoradapter](/jetpack/androidx/releases/cursoradapter) | Expose Cursor data to a ListView widget. |
+| [customview](/jetpack/androidx/releases/customview) | Implement custom views. |
+| [databinding \*](/jetpack/androidx/releases/databinding) | Bind UI components in your layouts to data sources in your app using a declarative format. |
+| [datastore](/jetpack/androidx/releases/datastore) | Store data asynchronously, consistently, and transactionally, overcoming some of the drawbacks of SharedPreferences |
+| [documentfile](/jetpack/androidx/releases/documentfile) | View a file document. |
+| [draganddrop](/jetpack/androidx/releases/draganddrop) | Accept drag-and-drop data from another app or within an app, and show a consistent drop target affordance. |
+| [drawerlayout](/jetpack/androidx/releases/drawerlayout) | Implement a Material Design drawer widget. |
+| [dynamicanimation](/jetpack/androidx/releases/dynamicanimation) | Create smooth animations with a physics-based animation API. |
+| [emoji](/jetpack/androidx/releases/emoji) | Display emoji in current and older devices. |
+| [emoji2](/jetpack/androidx/releases/emoji2) | Display emoji in current and older devices. |
+| [enterprise](/jetpack/androidx/releases/enterprise) | Create enterprise-ready applications. |
+| [exifinterface](/jetpack/androidx/releases/exifinterface) | Read and write image file EXIF tags. |
+| [fragment \*](/jetpack/androidx/releases/fragment) | Segment your app into multiple, independent screens that are hosted within an Activity. |
+| [games](/jetpack/androidx/releases/games) | Use the Android Game SDK natively in your app to perform complex games tasks, like Frame Pacing. |
+| [glance](/jetpack/androidx/releases/glance) | Build layouts for remote surfaces using a Jetpack Compose-style API. |
+| [glance.wear](/jetpack/androidx/releases/glance-wear) | Glance Wear is a library for building Widgets for Wear OS |
+| [graphics](/jetpack/androidx/releases/graphics) | Leverage graphics facilities across multiple Android platform releases |
+| [gridlayout](/jetpack/androidx/releases/gridlayout) | Implement a grid layout. |
+| [health](/jetpack/androidx/releases/health) | Create performant health applications in a platform agnostic way. |
+| [health.connect](/jetpack/androidx/releases/health-connect) | Allows developers to read or write user's health and fitness records. |
+| [heifwriter](/jetpack/androidx/releases/heifwriter) | Encode an image or image collection in HEIF format using the available codecs on the Android device. |
+| [hilt \*](/jetpack/androidx/releases/hilt) | Extend the functionality of Dagger Hilt to enable dependency injection of certain classes from the androidx libraries. |
+| [ink](/jetpack/androidx/releases/ink) | Inspire best-in-class pen apps. Lower the developer barrier to entry for high performance, beautiful inking experiences. |
+| [input](/jetpack/androidx/releases/input) | Reduce the latency of input interactions by predicting future MotionEvents |
+| [interpolator](/jetpack/androidx/releases/interpolator) | Use animation interpolators on older platforms. |
+| [javascriptengine](/jetpack/androidx/releases/javascriptengine) | Enable your Android app to evaluate JavaScript. |
+| [jetifier](/jetpack/androidx/releases/jetifier) | A standalone tool that migrates a library's dependencies on the deprecated support library to equivalent AndroidX dependencies. |
+| [leanback](/jetpack/androidx/releases/leanback) | Use Compose for TV instead of this artifact. |
+| [legacy](/jetpack/androidx/releases/legacy) | This artifact and its classes are deprecated. Starting with Android 8, background check restrictions make this class no longer useful. |
+| [lifecycle \*](/jetpack/androidx/releases/lifecycle) | Build lifecycle-aware components that can adjust behavior based on the current lifecycle state of an activity or fragment. |
+| [lint](/jetpack/androidx/releases/lint) | Lint checks to verify usage of Gradle APIs |
+| [loader](/jetpack/androidx/releases/loader) | Load data for your UI that survives configuration changes. |
+| [localbroadcastmanager](/jetpack/androidx/releases/localbroadcastmanager) | This artifact and its classes are deprecated. Use LiveData or reactive streams instead. |
+| [media](/jetpack/androidx/releases/media) | Share media contents and controls with other apps. Superseded by media3. |
+| [media3 \*](/jetpack/androidx/releases/media3) | Support libraries for media use cases. |
+| [mediarouter](/jetpack/androidx/releases/mediarouter) | Enable media display and playback on remote receiver devices using a common user interface. |
+| [multidex](/jetpack/androidx/releases/multidex) | Deploy applications with multiple dex files on pre-Android 5 devices. |
+| [metrics](/jetpack/androidx/releases/metrics) | Track and report various runtime metrics for your application |
+| [navigation \*](/jetpack/androidx/releases/navigation) | Build and structure your in-app UI, handle deep links, and navigate between screens. |
+| [navigation3](/jetpack/androidx/releases/navigation3) | Navigation 3 is a new navigation library designed to work with Compose. |
+| [navigationevent](/jetpack/androidx/releases/navigationevent) | The Navigation Event library provides a KMP-first API for handling system back as well as [Predictive Back](/guide/navigation/custom-back/predictive-back-gesture). |
+| [paging \*](/jetpack/androidx/releases/paging) | Load data in pages, and present it in a RecyclerView. |
+| [palette](/jetpack/androidx/releases/palette) | Extract representative color palettes from images. |
+| [pdf](/jetpack/androidx/releases/pdf) | A library to add pdf viewing capabilities inside apps. |
+| [percentlayout](/jetpack/androidx/releases/percentlayout) | This artifact and its classes are deprecated. Use ConstraintLayout and associated layouts instead. |
+| [performance](/jetpack/androidx/releases/performance) | Provides source annotations for performance optimizations. |
+| [photopicker](/jetpack/androidx/releases/photopicker) | This library provides an integration for Compose and Android Views for the embedded photo picker. |
+| [preference](/jetpack/androidx/releases/preference) | Build interactive settings screens without needing to interact with device storage or manage the UI. |
+| [print](/jetpack/androidx/releases/print) | Print photos, docs, and other graphics and images from your app. |
+| [privacysandbox.activity](/jetpack/androidx/releases/privacysandbox-activity) | TODO |
+| [privacysandbox.ads](/jetpack/androidx/releases/privacysandbox-ads) | This library enables integration with Privacy Preserving APIs, which are part of Privacy Sandbox on Android. |
+| [privacysandbox.plugins](/jetpack/androidx/releases/privacysandbox-plugins) | Android Privacy Sandbox Sdk Library Gradle Plugin |
+| [privacysandbox.sdkruntime](/jetpack/androidx/releases/privacysandbox-sdkruntime) | This library provides components for SdkRuntime aware consumers |
+| [privacysandbox.tools](/jetpack/androidx/releases/privacysandbox-tools) | A library to utilize the Privacy Sandbox functionality in Android |
+| [privacysandbox.ui](/jetpack/androidx/releases/privacysandbox-ui) | TODO |
+| [profileinstaller](/jetpack/androidx/releases/profileinstaller) | Enables libraries to prepopulate ahead of time compilation traces to be read by ART. |
+| [recommendation](/jetpack/androidx/releases/recommendation) | Promote content to the Android TV Launcher home screen. |
+| [recyclerview](/jetpack/androidx/releases/recyclerview) | Display large sets of data in your UI while minimizing memory usage. |
+| [remotecallback](/jetpack/androidx/releases/remotecallback) | Create a wrapper that makes it easier for developers to provide a PendingIntent. |
+| [resourceinspection](/jetpack/androidx/releases/resourceinspection) | Surface the attributes of custom views in Android Studio’s Live Layout Inspector. |
+| [room \*](/jetpack/androidx/releases/room) | Create, store, and manage persistent data backed by a SQLite database. |
+| [room3 \*](/jetpack/androidx/releases/room3) | Create, store, and manage persistent data backed by a SQLite database. |
+| [savedstate](/jetpack/androidx/releases/savedstate) | Write pluggable components that save the UI state when a process dies, and restore it when the process restarts. |
+| [security](/jetpack/androidx/releases/security) | Safely manage keys and encrypt files and sharedpreferences. |
+| [sharetarget](/jetpack/androidx/releases/sharetarget) | Provide backwards compatibility for using shortcuts as direct share targets. |
+| [slice](/jetpack/androidx/releases/slice) | Display templated UI elements outside your app. |
+| [slidingpanelayout](/jetpack/androidx/releases/slidingpanelayout) | Implement a sliding pane UI pattern. |
+| [startup](/jetpack/androidx/releases/startup) | Implement a straightforward, performant way to initialize components at app startup. |
+| [sqlite](/jetpack/androidx/releases/sqlite) | Work with local SQLite databases. If possible, use Room instead. |
+| [swiperefreshlayout](/jetpack/androidx/releases/swiperefreshlayout) | Implement the swipe-to-refresh UI pattern. |
+| [test \*](/jetpack/androidx/releases/test) | Testing in Android. |
+| [test.uiautomator](/jetpack/androidx/releases/test-uiautomator) | Framework for cross app functional UI testing |
+| [textclassifier](/jetpack/androidx/releases/textclassifier) | Identifies conversations, links, selections, and other similar constructs in text. |
+| [tracing](/jetpack/androidx/releases/tracing) | Write trace events to the system trace buffer. |
+| [transition](/jetpack/androidx/releases/transition) | Animate motion in the UI with starting and ending layouts. |
+| [tv](/jetpack/androidx/releases/tv) | Provides developers with Compose and Material design functionalities in order to write applications for TV |
+| [tvprovider](/jetpack/androidx/releases/tvprovider) | Provide Android TV channels. |
+| [text-vertical](/jetpack/androidx/releases/text-vertical) | TODO |
+| [xr.arcore](/jetpack/androidx/releases/xr-arcore) | Bring digital content into the real world with perception capabilities. |
+| [xr.compose](/jetpack/androidx/releases/xr-compose) | Declaratively build spatial UI layouts that take advantage of Android XR’s spatial capabilities. |
+| [xr.compose.material3](/jetpack/androidx/releases/xr-compose-material3) | Build with Material components and layouts that adapt for XR |
+| [xr.glimmer](/jetpack/androidx/releases/xr-glimmer) | Design language and UI toolkit for building augmented Android XR experiences |
+| [xr.projected](/jetpack/androidx/releases/xr-projected) | Build experiences that leverage the unique capabilities of connected XR devices. |
+| [xr.runtime](/jetpack/androidx/releases/xr-runtime) | Start your custom AR or 3D session with our native runtime. |
+| [xr.scenecore](/jetpack/androidx/releases/xr-scenecore) | Build and manipulate the Android XR scene graph with 3D content. |
+| [vectordrawable](/jetpack/androidx/releases/vectordrawable) | Render vector graphics. |
+| [versionedparcelable](/jetpack/androidx/releases/versionedparcelable) | Provides a stable and compact binary serialization format that can be passed across processes or persisted safely. |
+| [viewpager](/jetpack/androidx/releases/viewpager) | Display Views or Fragments in a swipeable format. If possible, use viewpager2 instead. |
+| [viewpager2](/jetpack/androidx/releases/viewpager2) | Display Views or Fragments in a swipeable format. |
+| [wear](/jetpack/androidx/releases/wear) | Create applications for Wear OS by Google smartwatches. |
+| [wear.compose](/jetpack/androidx/releases/wear-compose) | Write Jetpack Compose applications for Wear OS devices by providing functionality to support different device sizes and navigation gestures. |
+| [wear.compose.remote](/jetpack/androidx/releases/wear-compose-remote) | TODO |
+| [wear.protolayout](/jetpack/androidx/releases/wear-protolayout) | This library allows defining a set of UI layouts and non-UI expressions to be rendered/evaluated on remote surfaces. |
+| [wear.tiles](/jetpack/androidx/releases/wear-tiles) | Create applications for Wear OS by Google smartwatches. |
+| [wear.watchface](/jetpack/androidx/releases/wear-watchface) | Create applications for Wear OS by Google smartwatches. |
+| [wear.watchfacepush](/jetpack/androidx/releases/wear-watchfacepush) | Watch Face Push allows a Wear OS app to install a watch face on a watch programmatically. |
+| [webgpu](/jetpack/androidx/releases/webgpu) | A modern GPU API for graphics and compute from Kotlin. |
+| [webkit](/jetpack/androidx/releases/webkit) | Work with modern WebView APIs on Android 5 and above. |
+| [window](/jetpack/androidx/releases/window) | Helps support different device form factors such as foldable devices. |
+| [window.extensions.core](/jetpack/androidx/releases/window-extensions-core) | The Core APIs for Window Manager Library Extensions |
+| [work \*](/jetpack/androidx/releases/work) | Schedule and execute deferrable, constraint-based background tasks. |
+| [Material Design Components \*](https://m3.material.io/develop/android/jetpack-compose) | Modular and customizable Material Design UI components for Android. |

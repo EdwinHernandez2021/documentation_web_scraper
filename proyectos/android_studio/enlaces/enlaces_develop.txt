@@ -1,0 +1,9 @@
+https://developer.android.com/develop
+https://developer.android.com/develop/background-work
+https://developer.android.com/develop/background-work/background-tasks
+https://developer.android.com/develop/connectivity
+https://developer.android.com/develop/ui
+https://developer.android.com/develop/ui/compose/adopt
+https://developer.android.com/develop/ui/compose/layouts/adaptive
+https://developer.android.com/develop/xr
+https://developer.android.com/developer-verification

@@ -1,0 +1,32 @@
+# Utilities[Â¶](#utilities "Link to this heading")
+
+The functions in this chapter perform various utility tasks, ranging from
+helping C code be more portable across platforms, using Python modules from C,
+and parsing function arguments and constructing Python values from C values.
+
+* [Operating System Utilities](sys.html)
+* [System Functions](sys.html#system-functions)
+* [Process Control](sys.html#process-control)
+* [Importing Modules](import.html)
+* [Data marshalling support](marshal.html)
+* [Parsing arguments and building values](arg.html)
+  + [Parsing arguments](arg.html#parsing-arguments)
+    - [Strings and buffers](arg.html#strings-and-buffers)
+    - [Numbers](arg.html#numbers)
+    - [Other objects](arg.html#other-objects)
+    - [API Functions](arg.html#api-functions)
+  + [Building values](arg.html#building-values)
+* [String conversion and formatting](conversion.html)
+* [Character classification and conversion](conversion.html#character-classification-and-conversion)
+* [PyHash API](hash.html)
+* [Reflection](reflection.html)
+* [Codec registry and support functions](codec.html)
+  + [Codec lookup API](codec.html#codec-lookup-api)
+  + [Registry API for Unicode encoding error handlers](codec.html#registry-api-for-unicode-encoding-error-handlers)
+  + [Codec utility variables](codec.html#codec-utility-variables)
+* [PyTime C API](time.html)
+  + [Types](time.html#types)
+  + [Clock Functions](time.html#clock-functions)
+  + [Raw Clock Functions](time.html#raw-clock-functions)
+  + [Conversion functions](time.html#conversion-functions)
+* [Support for Perf Maps](perfmaps.html)
